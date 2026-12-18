@@ -10,5 +10,12 @@
       "destination": "/engenharia-subaquatica-litoral-sp-rj/",
       "permanent": true
     }
+  ],
+  "routes": [
+    {
+      "src": "^/(?!assets/|favicon\\.png$|index\\.html$).*",
+      "dest": "/index.html",
+      "status": 503
+    }
   ]
 }
